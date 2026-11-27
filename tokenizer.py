@@ -1,6 +1,6 @@
 import tiktoken
 
-def analyze_token(text):
+def analyze_tokens(text):
     # Load the tokenizer
     encoding=tiktoken.get_encoding("o200k_base")
 
@@ -27,4 +27,6 @@ def analyze_token(text):
     return len(tokens)
 
 
-analyze_token("Hello my name is vishesh unadkat and i am computer engineering student at vvp engineering college.")
+analyze_tokens("Hello my name is vishesh unadkat and i am computer engineering student at vvp engineering college.")
+
+
